@@ -1,0 +1,7 @@
+{
+  "builds": [
+    { "src": "api/optimize.js", "use": "@vercel/node" },
+    { "src": "index.html", "use": "@vercel/static" }
+  ],
+  "installCommand": "npm install --arch=x64 --platform=linux sharp"
+}
